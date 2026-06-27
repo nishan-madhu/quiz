@@ -1,0 +1,33 @@
+body{
+    margin: 0;
+}
+.logo{
+    display: block;
+    background-color: rgb(144, 42, 165);
+    text-align: left;
+    font-size: 3em;
+    color: antiquewhite;
+}
+.button{
+    
+    font-size: 2em;
+    background-color: rgba(197, 142, 248, 0.884);
+    display: inline-block;
+    height: 300px;
+    width: 300px;
+    margin: 50px;
+    text-align: center;
+    
+}
+.button a{
+    text-decoration: none;
+    
+}
+.button:hover{
+    animation-name: grow;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+}
+@keyframes grow{
+80%{transform: scale(1.2,1.2);}
+}

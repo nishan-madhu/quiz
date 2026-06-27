@@ -1,0 +1,31 @@
+body{
+  margin: 0;
+}
+.logo{
+  display: block;
+  background-color: rgb(144, 42, 165);
+  text-align: left;
+  font-size: 3em;
+  color: antiquewhite;
+}
+.borderless tbody tr td, .borderless tbody tr th, .borderless thead tr th {
+  border: none;
+}
+
+.row-divider {
+  border-bottom: 1px solid #ccc;
+}
+
+input[type="text"] {
+  box-sizing: border-box;
+}
+
+input[type="radio"] {
+  margin-top: -5px;
+  vertical-align: middle;
+}
+
+.text-lg {
+  font-size: 19px;
+  margin: 0 0 0 0;
+}
